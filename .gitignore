@@ -45,4 +45,4 @@ app.*.map.json
 /android/app/release
 
 #LLMModels in assets
-/assets/llm_models/
+/assets/llm_models/*
