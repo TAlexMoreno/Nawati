@@ -45,9 +45,12 @@ class LiveSessionScreen extends ConsumerWidget {
                 ),
                 child: SingleChildScrollView(
                   child: Text(
-                    sessionState.transcript.isEmpty
+                    sessionState.accumulatedTranscript.isEmpty
                         ? "No transcript available"
-                        : sessionState.transcript,
+                        : sessionState.accumulatedTranscript,
+                    style: theme.textTheme.bodyLarge?.copyWith(
+                      color: theme.colorScheme.onPrimary,
+                    ),
                   ),
                 ),
               ),

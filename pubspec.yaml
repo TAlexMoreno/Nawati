@@ -35,4 +35,6 @@ flutter:
     - assets/llm_models/sentencepiece.bpe.model
     - assets/llm_models/ggml-tiny-q8_0.bin
     - assets/llm_models/ggml-tiny-q5_1.bin
+    - assets/llm_models/ggml-small-q5_1.bin
+    - assets/llm_models/ggml-small-q8_0.bin
     
