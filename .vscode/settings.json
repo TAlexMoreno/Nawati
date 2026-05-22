@@ -1,3 +1,5 @@
 {
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
+    "cmake.sourceDirectory": "C:/Users/siste/Projects/nawati/native",
+    "C_Cpp.default.compilerPath": "C:/Users/siste/AppData/Local/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe"
 }

@@ -5,9 +5,7 @@ enum AuthStatus { authenticated, unauthenticated }
 class AuthManager extends AsyncNotifier<AuthStatus> {
   @override
   Future<AuthStatus> build() async {
-    await Future.delayed(const Duration(seconds: 2));
-    var hasToken = bool.parse("0");
-    return hasToken ? AuthStatus.authenticated : AuthStatus.unauthenticated;
+    return AuthStatus.authenticated;
   }
 }
 
