@@ -4,7 +4,6 @@ import 'package:go_router/go_router.dart';
 import 'package:nawati/features/auth/ui/auth_manager.dart';
 import 'package:nawati/features/auth/ui/login_screen.dart';
 import 'package:nawati/features/auth/ui/splash_screen.dart';
-import 'package:nawati/features/home/ui/home_screen.dart';
 import 'package:nawati/features/voice_order/ui/screens/live_session_screen.dart';
 
 final _routerRefreshProvider = Provider<_RouterRefreshNotifier>((ref) {
